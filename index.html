@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Digital</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+</head>
+<body>
+    <div id="thankYouModal" class="modal">
+    <div class="modal-content">
+        <!-- SVG Centang Hijau Modern (Tanpa File GIF/PNG luar) -->
+        <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+                <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM10 17L5 12L6.41 10.59L10 14.17L17.59 6.58L19 8L10 17Z" fill="#4CAF50"/>
+            </svg>
+        </div>
+        <h3>Pengiriman Berhasil!</h3>
+        <p>Terima kasih ya sudah melakukan konfirmasi.</p>
+        <button id="closeModal">Tutup</button>
+    </div>
+    </div>
+
+
+        <!-- Overlay Buka Undangan -->
+    <div id="overlay">
+        <div class="overlay-content">
+            <h2>Undangan Spesial Untukmu</h2>
+            <button id="startButton">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="myAudio" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+        Browser kamu tidak mendukung audio.
+    </audio>
+
+    <!-- Tombol Kontrol Musik (Floating) -->
+    <button id="musicControl" class="music-btn">
+        <span id="musicIcon">🎵</span>
+    </button>
+
+    <div class="container">
+        <header class="hero">
+            <h1>Undangan Ulang Tahun</h1>
+            <p>Saya mengundang Kalian untuk merayakan hari spesial Saya</p>
+            <div id="countdown" class="countdown-container">
+            <div class="time-segment">
+                <span id="months">0</span>
+                <p>Bulan</p>
+            </div>
+            <div class="time-segment">
+                <span id="days">0</span>
+                <p>Hari</p>
+            </div>
+            <div class="time-segment">
+                <span id="hours">0</span>
+                <p>Jam</p>
+            </div>
+            <div class="time-segment">
+                <span id="minutes">0</span>
+                <p>Menit</p>
+            </div>
+            <div class="time-segment">
+                <span id="seconds">0</span>
+                <p>Detik</p>
+            </div>
+            </div>
+
+        </header>
+
+        <section class="couple">
+            <div class="photo"></div>
+            <!-- Jika ingin pakai tag img: <img src="OM.JPG" alt="Foto Mempelai"> -->
+            <h2>Inayah Azelea Putri</h2>
+            <p>Ulang Tahun pada 18 Maret 2026</p>
+        </section>
+
+        <section class="event-details">
+            <h3>Waktu & Lokasi</h3>
+            <p><strong>Penyabutan Tamu:</strong> 18 Maret 2026, 08:00 - 10:00</p>
+            <p><strong>Resepsi:</strong> 18 Maret 2026, 11:00 - 00:00</p>
+            <p><strong>Lokasi:</strong> Komplek asri, Jl. laskar, bandung</p>
+        </section>
+
+        <section class="rsvp">
+            <h3>Konfirmasi Kehadiran</h3>
+            <form id="rsvpForm">
+                <input type="text" id="name" placeholder="Nama Anda" required />
+                <input type="email" id="email" placeholder="Email" required />
+                <select id="attendance" required>
+                    <option value="">Apakah Anda hadir?</option>
+                    <option value="hadir">Hadir</option>
+                    <option value="tidak hadir">Tidak Hadir</option>
+                </select>
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+        <footer>
+            <p>&copy; 2026 Undangan Digital Azel</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
